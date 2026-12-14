@@ -1,0 +1,4 @@
+customtkinter
+Pillow
+curl_cffi
+yt-dlp
